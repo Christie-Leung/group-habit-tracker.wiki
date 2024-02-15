@@ -1,4 +1,4 @@
-### Stage 1 Features
+# Stage 1 Features
 - Use third party authentication to create user profiles
 - Allow users to create or join a group
 - Each group may have multiple habits
@@ -6,7 +6,7 @@
 - Users may opt-in and out of habits within a group
 
 
-### Models
+# Models
 - User
 - Group
 - Habit
